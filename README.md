@@ -77,8 +77,6 @@ https://app.netlify.com/teams/pedro-donoso/sites
 
 ## Credentials:
 
-![Skillnet](https://media.licdn.com/dms/image/v2/D4D22AQEpE-jrIatZgg/feedshare-shrink_1280/B4DZ4eyoCxJ8AQ-/0/1778633048544?e=1780531200&v=beta&t=vQ9h3EcYEGrazl2ngFDbjTxKVSX3aOIWu_W2rl3qxik)
-
 https://view.pok.tech/c/ee39da32-984d-400e-b6d6-7cada749b7a5
 
 ![DescargarCertificado_page-0001](https://github.com/user-attachments/assets/55e07ed5-1219-4842-b12c-542dd2acfb7b)
